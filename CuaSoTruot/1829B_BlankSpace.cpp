@@ -17,19 +17,15 @@ int main()
         cin >> vec[i];
        }
 
-       int blankSpace = 0;
-       int MaxBlank = 0;
+       int left = 0;
+       int MaxBlank = 1;
 
        for (int i = 0; i < n; i++)
        {
-        if(vec[i] == 0){//ktra coi ltiep so 0
-            blankSpace++;
-            if(blankSpace > MaxBlank){
-                MaxBlank = blankSpace;
-            }
-        }else{
-            blankSpace = 0;
-        }
+       if(vec[i] == 1){
+        left = i + 1;
+       }
+       MaxBlank = max(MaxBlank, i - left + 1);
        }
        
       cout << MaxBlank << '\n'; 
