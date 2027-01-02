@@ -32,7 +32,7 @@ void solve(){
 
     //tong khi doan l r doi thanh k
     //tinh xem doan nay co nhieu so, xong nhan K la bang tong moi luon
-    long long new_segment = pref[r - l + 1]*k;
+    long long new_segment = (r - l + 1)*k;
 
     //tong all khi da thay thanh k
     long long new_sum = sum - odd_segment + new_segment;
