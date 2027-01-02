@@ -18,7 +18,7 @@ int main()
        }
 
        int left = 0;
-       int MaxBlank = 1;
+       int MaxBlank = 0;
 
        for (int i = 0; i < n; i++)
        {
